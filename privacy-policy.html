@@ -11,10 +11,13 @@
   main { max-width:720px; margin:0 auto; padding:48px 16px 80px; }
   h1 { font-size:28px; margin:0 0 4px; }
   h2 { font-size:20px; margin:32px 0 8px; }
+  h3 { font-size:17px; margin:20px 0 6px; }
   .meta { color:var(--muted); margin:0 0 24px; }
   hr { border:0; border-top:1px solid var(--line); margin:48px 0; }
   a { color:var(--accent); }
   nav a { margin-right:16px; }
+  table { border-collapse:collapse; width:100%; margin:8px 0 16px; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
 </style>
 </head>
 <body>
@@ -22,75 +25,176 @@
 <nav><a href="index.html">VerveGames</a><a href="#ko">한국어</a></nav>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: 2026-12-01</p>
+<p class="meta">Effective date: 2026-12-17</p>
 
-<p>This Privacy Policy explains how VerveGames ("we", "us") handles information when you play our mobile games published on Google Play and the Apple App Store under the developer name "VerveGames" (the "Games").</p>
+<p>This Privacy Policy explains how VerveGames ("we", "us") handles information when you play our mobile games published on Google Play and the Apple App Store under the developer name "VerveGames" (the "Games"). Section 1 applies to all Games. Section 2 describes the additional features of <strong>Drill Train: Idle Mining</strong>. Games not described in Section 2 do not collect personal information other than through ads (Section 1), and keep game progress only on your device.</p>
 
-<h2>1. Information we collect</h2>
-<p>We do not ask you to create an account, and we do not collect your name, email address, or phone number through the Games. Game progress is stored on your device.</p>
-<p>Our Games show advertisements through Google AdMob. Google AdMob may automatically collect information such as your device's advertising ID, IP address, device model and operating system, app interactions with ads, and approximate location derived from your IP address. This information is used to serve, measure, and improve ads and to prevent fraud.</p>
-<p>Some Games use Google Analytics for Firebase and Firebase Crashlytics. They may collect an app instance ID, device model, operating system and app version, language and country settings, in-game events (such as levels reached and features used), and crash reports. This information is used to understand how the Games are played, to fix crashes, and to improve the Games. It is not used to identify you personally.</p>
+<h2>1. All Games: advertising</h2>
+<p>Games that show ads use Google AdMob. Google AdMob may automatically collect information such as your device's advertising ID, app set ID, IP address, device model and operating system, your interactions with ads, diagnostic information, and approximate location derived from your IP address. This information is used to serve, measure, and improve ads and to prevent fraud.</p>
 
-<h2>2. Third-party services</h2>
-<p>The Games use the following third-party services, each governed by its own privacy policy:</p>
+<h2>2. Drill Train: Idle Mining</h2>
+
+<h3>2.1 Game account</h3>
+<p>When you first open the game, it creates an anonymous game account for you through Firebase Authentication. We do not ask for your name, email address, or phone number. If you use Google Play Games on Android, the game links your Google Play Games account to this game account, so you can keep your progress on a new device. We receive your Google Play Games player ID and display name for this.</p>
+
+<h3>2.2 Cloud save</h3>
+<p>Your game progress is saved on your device and, when you are online, also on our server (Cloud Firestore) under your game account. The server keeps a few backup copies of your save so we can restore your progress if something goes wrong.</p>
+
+<h3>2.3 In-app purchases</h3>
+<p>Purchases are processed by Google Play (or the Apple App Store). We do not receive your payment card details. To deliver your item and to stop the same receipt from being used twice, the game sends the purchase receipt to our server, which checks it with Google Play and records the product, order ID, and a hashed purchase token together with your game account.</p>
+
+<h3>2.4 Analytics and crash reports</h3>
+<p>We use Google Analytics for Firebase to understand how the game is played (for example sessions, progress, and purchases), together with your game account ID and app instance ID. We use Firebase Crashlytics to receive crash reports, which include stack traces and device information. We use Firebase Remote Config and Cloud Functions to change game settings and run server features; these services receive technical information such as your IP address, app version, language, and country.</p>
+
+<h3>2.5 Notifications and support</h3>
+<p>Reminders are local notifications scheduled on your device; we do not send push messages from a server. If you contact us from the game, your email includes your game account ID so we can find your account. We use your email address only to reply to you.</p>
+
+<h3>2.6 Summary of the information we process</h3>
+<p>Game account ID, Google Play Games player ID and display name, game progress and its backups, purchase records (product, order ID, hashed purchase token), app usage events, crash reports and device information, advertising ID, app set ID, app instance ID, Firebase installation ID, IP address and approximate location, and your email address if you contact us.</p>
+
+<h2>3. How we use information</h2>
 <ul>
-  <li>Google AdMob: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
-  <li>Google Analytics for Firebase and Firebase Crashlytics: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-  <li>Google Play Services: <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-  <li>Apple App Store: <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
+  <li>To run the game: keep your account and progress, deliver purchases, and send in-game items.</li>
+  <li>To prevent fraud and cheating, for example receipt reuse.</li>
+  <li>To understand and improve the game and fix crashes.</li>
+  <li>To show and measure ads (Google AdMob).</li>
 </ul>
 
-<h2>3. Your choices</h2>
-<p>You can reset your advertising ID or opt out of personalized ads in your device settings (Settings &gt; Google &gt; Ads on most Android devices). On iPhone and iPad, the Game asks for your permission before your device's advertising identifier is used for tracking (App Tracking Transparency), and you can change this at any time in Settings &gt; Privacy &amp; Security &gt; Tracking. Users in the European Economic Area, the United Kingdom, and Switzerland are asked for consent before personalized ads are shown, and can change this choice in the Game.</p>
+<h2>4. Sharing and service providers</h2>
+<p>We do not sell your personal information. Google AdMob collects and uses data for advertising as described in Google's policies. Google LLC processes data on our behalf as our service provider for the following: user authentication, cloud save and server functions, analytics, crash reports, and remote settings (Firebase), account linking (Google Play Games), and purchases (Google Play Billing).</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  <li><a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
+  <li>On iPhone and iPad, purchases are processed by the Apple App Store: <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
+</ul>
 
-<h2>4. Children</h2>
-<!-- [확인] Confirm the target audience chosen in Play Console. If any game targets children under 13, this section and the ad settings must change. -->
+<h2>5. International transfer</h2>
+<table>
+  <tr><th>Recipient</th><td>Google LLC (contact: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>)</td></tr>
+  <tr><th>Country</th><td>United States (our Cloud Firestore database is in the US multi-region nam5, and our Cloud Functions run in us-central1), and other countries where Google operates</td></tr>
+  <tr><th>When and how</th><td>Sent over an encrypted network connection while you use the game</td></tr>
+  <tr><th>Items</th><td>The items in Section 2.6</td></tr>
+  <tr><th>Purpose and retention</th><td>As described in Sections 3 and 8</td></tr>
+  <tr><th>How to refuse</th><td>Stop using the game and delete your account (Section 8). Without this transfer, the online features of the game cannot be provided.</td></tr>
+</table>
+
+<h2>6. Automatic collection and your choices</h2>
+<p>The game uses software development kits (Google AdMob and Firebase) that collect information automatically, as described above. You can reset your advertising ID or opt out of personalized ads in your device settings (Settings &gt; Google &gt; Ads on most Android devices). On iPhone and iPad, the game asks for your permission before your device's advertising identifier is used for tracking (App Tracking Transparency), and you can change this at any time in Settings &gt; Privacy &amp; Security &gt; Tracking. Users in the European Economic Area, the United Kingdom, and Switzerland are asked for consent before personalized ads are shown, and can change this choice from the Privacy Options button in the game's Settings.</p>
+
+<h2>7. Your rights</h2>
+<p>You can ask us to access, correct, or delete your information, or to stop processing it, by emailing us at the address in Section 11. If you write from <em>Contact Us</em> in the game's Settings, your game account ID is added automatically so we can find your account. You can also delete your account and server data yourself in the game (Section 8). We reply within 30 days.</p>
+
+<h2>8. Retention and deletion</h2>
+<table>
+  <tr><th>Data</th><th>How long we keep it</th></tr>
+  <tr><td>Game account, cloud save and its backups, in-game mail</td><td>Until you delete your account</td></tr>
+  <tr><td>Purchase receipt records</td><td>Kept without your account ID after you delete your account, so the same receipt cannot be used twice (fraud prevention)</td></tr>
+  <tr><td>Analytics data</td><td>Deleted automatically after 14 months</td></tr>
+  <tr><td>Crash reports</td><td>90 days (Firebase Crashlytics)</td></tr>
+  <tr><td>Support emails</td><td>Until the request is handled</td></tr>
+</table>
+<p>To delete your account and server data, open Settings in the game and tap <em>Delete Cloud Data</em>. If you no longer have the game, follow the steps on our <a href="https://idle-dozer.web.app/delete.html">account deletion page</a>. When you delete your account, we delete your account, cloud save, backups, and in-game mail from our server right away, and remove your account ID from purchase receipt records. Uninstalling the game, or clearing its data in your device settings, removes the game data stored on your device.</p>
+
+<h2>9. Security</h2>
+<p>Data is sent over encrypted connections (HTTPS). Server rules allow each account to access only its own save. Access to the server is limited to the developer.</p>
+
+<h2>10. Children</h2>
 <p>The Games are not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13.</p>
 
-<h2>5. Data retention and deletion</h2>
-<p>Game data stored on your device is deleted when you uninstall the Game. For data collected by Google AdMob and Firebase, please refer to Google's privacy policy and Firebase's data retention terms. If you have any request regarding your data, contact us at the email below.</p>
+<h2>11. Contact and privacy officer</h2>
+<p>Privacy officer: Mooseong Park<br>Email: <a href="mailto:vervegames321@gmail.com">vervegames321@gmail.com</a></p>
 
-<h2>6. Changes to this policy</h2>
+<h2>12. Changes to this policy</h2>
 <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with a new effective date.</p>
-
-<h2>7. Contact</h2>
-<p>Email: <a href="mailto:vervegames321@gmail.com">vervegames321@gmail.com</a></p>
 
 <hr>
 
 <h1 id="ko">개인정보처리방침</h1>
-<p class="meta">시행일: 2026-12-01</p>
+<p class="meta">시행일: 2026-12-17</p>
 
-<p>이 개인정보처리방침은 VerveGames(이하 "개발자")가 Google Play와 Apple App Store에 "VerveGames" 개발자 이름으로 게시한 모바일 게임(이하 "게임")을 이용할 때 정보가 어떻게 처리되는지 설명합니다.</p>
+<p>이 개인정보처리방침은 VerveGames(이하 "개발자")가 Google Play와 Apple App Store에 "VerveGames" 개발자 이름으로 게시한 모바일 게임(이하 "게임")을 이용할 때 정보가 어떻게 처리되는지 설명합니다. 1절은 모든 게임에 적용되고, 2절은 <strong>Drill Train: Idle Mining</strong>에만 있는 기능을 설명합니다. 2절에 없는 게임은 광고(1절) 외에는 개인정보를 수집하지 않으며, 게임 진행은 기기에만 저장합니다.</p>
 
-<h2>1. 수집하는 정보</h2>
-<p>게임은 회원가입을 요구하지 않으며, 게임을 통해 이름, 이메일 주소, 전화번호를 수집하지 않습니다. 게임 진행 정보는 이용자의 기기에 저장됩니다.</p>
-<p>게임은 Google AdMob을 통해 광고를 표시합니다. Google AdMob은 기기의 광고 ID, IP 주소, 기기 모델과 운영체제, 광고와의 상호작용, IP 주소로 추정한 대략적인 위치 등의 정보를 자동으로 수집할 수 있습니다. 이 정보는 광고 제공, 측정, 개선과 부정 사용 방지에 쓰입니다.</p>
-<p>일부 게임은 Google Analytics for Firebase와 Firebase Crashlytics를 사용합니다. 이 서비스는 앱 인스턴스 ID, 기기 모델, 운영체제와 앱 버전, 언어와 국가 설정, 게임 안 이벤트(도달한 단계, 사용한 기능 등), 비정상 종료 보고를 수집할 수 있습니다. 이 정보는 게임 이용 방식을 이해하고, 비정상 종료를 고치고, 게임을 개선하는 데 쓰이며, 이용자 개인을 식별하는 데 쓰지 않습니다.</p>
+<h2>1. 모든 게임: 광고</h2>
+<p>광고가 있는 게임은 Google AdMob을 사용합니다. Google AdMob은 기기의 광고 ID, 앱 세트 ID, IP 주소, 기기 모델과 운영체제, 광고와의 상호작용, 진단 정보, IP 주소로 추정한 대략적인 위치 등의 정보를 자동으로 수집할 수 있습니다. 이 정보는 광고 제공, 측정, 개선과 부정 사용 방지에 쓰입니다.</p>
 
-<h2>2. 제3자 서비스</h2>
-<p>게임은 아래 제3자 서비스를 사용하며, 각 서비스의 개인정보처리방침이 적용됩니다.</p>
+<h2>2. Drill Train: Idle Mining</h2>
+
+<h3>2.1 게임 계정</h3>
+<p>게임을 처음 열면 Firebase Authentication으로 익명 게임 계정이 만들어집니다. 이름, 이메일 주소, 전화번호는 묻지 않습니다. Android에서 Google Play 게임즈를 사용하면, 새 기기에서도 진행을 이어 갈 수 있도록 Google Play 게임즈 계정을 이 게임 계정에 연결합니다. 이를 위해 Google Play 게임즈 플레이어 ID와 표시 이름을 받습니다.</p>
+
+<h3>2.2 클라우드 저장</h3>
+<p>게임 진행은 기기에 저장되고, 온라인일 때는 게임 계정 아래 서버(Cloud Firestore)에도 저장됩니다. 문제가 생겼을 때 진행을 되살릴 수 있도록 서버에 세이브 백업을 몇 개 둡니다.</p>
+
+<h3>2.3 인앱 구매</h3>
+<p>결제는 Google Play(또는 Apple App Store)가 처리하며, 개발자는 카드 정보를 받지 않습니다. 상품을 지급하고 같은 영수증을 두 번 쓰지 못하게 하려고, 게임은 구매 영수증을 서버로 보내고, 서버는 Google Play에 확인한 뒤 상품, 주문 ID, 해시한 구매 토큰을 게임 계정과 함께 기록합니다.</p>
+
+<h3>2.4 분석과 오류 보고</h3>
+<p>게임이 어떻게 플레이되는지(예: 세션, 진행, 구매) 알기 위해 Google Analytics for Firebase를 게임 계정 ID, 앱 인스턴스 ID와 함께 사용합니다. 오류 보고는 Firebase Crashlytics로 받으며, 여기에는 스택 트레이스와 기기 정보가 들어갑니다. 게임 설정 변경과 서버 기능에는 Firebase Remote Config와 Cloud Functions를 쓰며, 이 서비스는 IP 주소, 앱 버전, 언어, 국가 같은 기술 정보를 받습니다.</p>
+
+<h3>2.5 알림과 문의</h3>
+<p>알림은 기기 안에서 예약하는 로컬 알림이며, 서버에서 푸시를 보내지 않습니다. 게임 안에서 문의하면 계정을 찾을 수 있도록 메일에 게임 계정 ID가 들어갑니다. 이메일 주소는 답장에만 씁니다.</p>
+
+<h3>2.6 처리하는 개인정보 항목</h3>
+<p>게임 계정 ID, Google Play 게임즈 플레이어 ID와 표시 이름, 게임 진행과 백업, 구매 기록(상품, 주문 ID, 해시한 구매 토큰), 앱 이용 기록, 오류 보고와 기기 정보, 광고 ID, 앱 세트 ID, 앱 인스턴스 ID, Firebase 설치 ID, IP 주소와 대략적인 위치, 문의 시 이메일 주소</p>
+
+<h2>3. 처리 목적</h2>
 <ul>
-  <li>Google AdMob: <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></li>
-  <li>Google Analytics for Firebase, Firebase Crashlytics: <a href="https://firebase.google.com/support/privacy?hl=ko">Firebase의 개인정보 보호 및 보안</a>, <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></li>
-  <li>Google Play 서비스: <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></li>
-  <li>Apple App Store: <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a></li>
+  <li>게임 운영: 계정과 진행 보관, 구매 상품 지급, 게임 아이템 발송</li>
+  <li>영수증 재사용 같은 부정 사용과 치트 방지</li>
+  <li>게임 이해와 개선, 오류 수정</li>
+  <li>광고 표시와 측정(Google AdMob)</li>
 </ul>
 
-<h2>3. 이용자의 선택</h2>
-<p>기기 설정(대부분의 Android 기기에서 설정 &gt; Google &gt; 광고)에서 광고 ID를 재설정하거나 맞춤 광고를 거부할 수 있습니다. iPhone과 iPad에서는 기기의 광고 식별자를 추적에 쓰기 전에 게임이 허용 여부를 묻고(앱 추적 투명성), 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 언제든 바꿀 수 있습니다. 유럽 경제 지역, 영국, 스위스의 이용자에게는 맞춤 광고를 표시하기 전에 동의를 요청하며, 게임 안에서 선택을 바꿀 수 있습니다.</p>
+<h2>4. 제3자 제공과 처리 위탁</h2>
+<p>개발자는 개인정보를 판매하지 않습니다. Google AdMob은 Google 정책에 따라 광고 목적으로 데이터를 수집하고 이용합니다. 개발자는 아래 업무를 Google LLC에 위탁합니다.</p>
+<table>
+  <tr><th>위탁받는 자</th><th>위탁 업무</th></tr>
+  <tr><td>Google LLC (Firebase)</td><td>이용자 인증, 클라우드 저장과 서버 기능, 이용 분석, 오류 보고, 원격 설정</td></tr>
+  <tr><td>Google LLC (Google Play 게임즈)</td><td>게임 계정 연결</td></tr>
+  <tr><td>Google LLC (Google Play 결제)</td><td>결제 처리와 영수증 확인</td></tr>
+</table>
+<p><a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>, <a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호 및 보안</a>. iPhone과 iPad의 결제는 Apple App Store가 처리합니다: <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a></p>
 
-<h2>4. 아동</h2>
+<h2>5. 개인정보의 국외 이전</h2>
+<p>개발자는 정보주체와의 계약(게임 서비스 제공)의 체결과 이행을 위해 개인정보 처리를 위탁하고 보관하며, 아래 사항을 이 방침에 공개합니다(개인정보 보호법 제28조의8 제1항 제3호).</p>
+<table>
+  <tr><th>이전받는 자와 연락처</th><td>Google LLC (<a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>의 문의처)</td></tr>
+  <tr><th>이전 국가</th><td>미국(Cloud Firestore 데이터베이스는 미국 멀티 리전 nam5, Cloud Functions는 us-central1)과 Google이 운영하는 그 밖의 나라</td></tr>
+  <tr><th>이전 시기와 방법</th><td>게임을 이용할 때 암호화된 네트워크로 전송</td></tr>
+  <tr><th>이전 항목</th><td>2.6절의 항목</td></tr>
+  <tr><th>이용 목적과 보유 기간</th><td>3절과 8절과 같습니다</td></tr>
+  <tr><th>거부 방법과 효과</th><td>게임 이용을 멈추고 계정을 삭제하면 됩니다(8절). 이전을 거부하면 게임의 온라인 기능을 제공할 수 없습니다.</td></tr>
+</table>
+
+<h2>6. 자동 수집 장치와 이용자의 선택</h2>
+<p>게임에는 정보를 자동으로 수집하는 소프트웨어 개발 도구(Google AdMob, Firebase)가 들어 있으며, 수집 내용은 위와 같습니다. 기기 설정(대부분의 Android 기기에서 설정 &gt; Google &gt; 광고)에서 광고 ID를 재설정하거나 맞춤 광고를 거부할 수 있습니다. iPhone과 iPad에서는 기기의 광고 식별자를 추적에 쓰기 전에 게임이 허용 여부를 묻고(앱 추적 투명성), 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 언제든 바꿀 수 있습니다. 유럽 경제 지역, 영국, 스위스의 이용자에게는 맞춤 광고를 표시하기 전에 동의를 요청하며, 게임 설정의 개인정보 옵션 버튼으로 선택을 바꿀 수 있습니다.</p>
+
+<h2>7. 정보주체의 권리와 행사 방법</h2>
+<p>이용자는 언제든지 개인정보의 열람, 정정, 삭제, 처리정지를 요구할 수 있습니다. 11절의 이메일로 요청해 주세요. 게임 설정의 <em>문의하기</em>로 보내면 계정을 찾을 수 있도록 게임 계정 ID가 자동으로 들어갑니다. 계정과 서버 데이터는 게임 안에서 직접 삭제할 수도 있습니다(8절). 요청은 30일 이내에 처리하고 회신합니다. 만 14세 미만 아동의 법정대리인도 같은 방법으로 권리를 행사할 수 있습니다.</p>
+
+<h2>8. 보유 기간과 파기</h2>
+<table>
+  <tr><th>정보</th><th>보유 기간</th></tr>
+  <tr><td>게임 계정, 클라우드 세이브와 백업, 게임 우편</td><td>계정을 삭제할 때까지</td></tr>
+  <tr><td>구매 영수증 기록</td><td>계정 삭제 뒤에도 같은 영수증을 두 번 쓰지 못하게 계정 ID 없이 보관(부정 사용 방지)</td></tr>
+  <tr><td>분석 데이터</td><td>14개월 뒤 자동 삭제</td></tr>
+  <tr><td>오류 보고</td><td>90일(Firebase Crashlytics)</td></tr>
+  <tr><td>문의 메일</td><td>요청 처리가 끝날 때까지</td></tr>
+</table>
+<p>계정과 서버 데이터를 지우려면 게임 설정에서 <em>클라우드 데이터 삭제</em>를 누르세요. 게임이 없다면 <a href="https://idle-dozer.web.app/delete.html">계정 삭제 페이지</a>의 안내를 따라 주세요. 계정을 삭제하면 서버의 계정, 클라우드 세이브, 백업, 게임 우편을 바로 지우고, 구매 영수증 기록에서 계정 ID를 지웁니다. 지운 전자 정보는 되살릴 수 없습니다. 앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 기기에 저장된 게임 정보가 지워집니다.</p>
+
+<h2>9. 안전성 확보 조치</h2>
+<p>데이터는 암호화된 연결(HTTPS)로 전송합니다. 서버 규칙으로 각 계정은 자기 세이브에만 접근할 수 있습니다. 서버 접근은 개발자로 한정합니다.</p>
+
+<h2>10. 아동</h2>
 <p>게임은 만 13세 미만 아동을 대상으로 하지 않으며, 만 13세 미만 아동의 개인정보를 알면서 수집하지 않습니다.</p>
 
-<h2>5. 보관과 삭제</h2>
-<p>기기에 저장된 게임 정보는 게임을 삭제하면 함께 삭제됩니다. Google AdMob과 Firebase가 수집한 정보는 Google 개인정보처리방침과 Firebase의 보관 기준을 따릅니다. 정보와 관련한 요청은 아래 이메일로 연락해 주세요.</p>
+<h2>11. 개인정보 보호책임자와 연락처</h2>
+<p>개인정보 보호책임자: 박무성<br>이메일: <a href="mailto:vervegames321@gmail.com">vervegames321@gmail.com</a></p>
 
-<h2>6. 방침의 변경</h2>
+<h2>12. 방침의 변경</h2>
 <p>이 방침은 바뀔 수 있으며, 변경 내용은 이 페이지에 새 시행일과 함께 게시합니다.</p>
-
-<h2>7. 연락처</h2>
-<p>이메일: <a href="mailto:vervegames321@gmail.com">vervegames321@gmail.com</a></p>
 </main>
 </body>
 </html>
