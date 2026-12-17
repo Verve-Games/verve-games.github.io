@@ -89,12 +89,14 @@
 <table>
   <tr><th>Data</th><th>How long we keep it</th></tr>
   <tr><td>Game account, cloud save and its backups, in-game mail</td><td>Until you delete your account</td></tr>
-  <tr><td>Purchase receipt records</td><td>Kept without your account ID after you delete your account, so the same receipt cannot be used twice (fraud prevention)</td></tr>
+  <tr><td>Disaster-recovery backups</td><td>Expire on their own within 7 days after you delete your account</td></tr>
+  <tr><td>Deletion request record (your account ID and the time you asked)</td><td>Kept after you delete your account, so a device that is still signed in cannot write the deleted data back</td></tr>
+  <tr><td>Purchase receipt records (product, order ID, hashed purchase token)</td><td>Kept without your account ID after you delete your account, with the time it was deleted, so the same receipt cannot be used twice (fraud prevention)</td></tr>
   <tr><td>Analytics data</td><td>Deleted automatically after 14 months</td></tr>
   <tr><td>Crash reports</td><td>90 days (Firebase Crashlytics)</td></tr>
   <tr><td>Support emails</td><td>Until the request is handled</td></tr>
 </table>
-<p>To delete your account and server data, open Settings in the game and tap <em>Delete Cloud Data</em>. If you no longer have the game, follow the steps on our <a href="https://idle-dozer.web.app/delete.html">account deletion page</a>. When you delete your account, we delete your account, cloud save, backups, and in-game mail from our server right away, and remove your account ID from purchase receipt records. Uninstalling the game, or clearing its data in your device settings, removes the game data stored on your device.</p>
+<p>To delete your account and server data, open Settings in the game and tap <em>Delete Cloud Data</em>. If you no longer have the game, follow the steps on our <a href="https://idle-dozer.web.app/delete.html">account deletion page</a>. When you delete your account, we delete your account, cloud save, backups, and in-game mail from our server right away, and remove your account ID from purchase receipt records. Copies in our automatic disaster-recovery backups expire on their own within 7 days and are not used to restore deleted accounts. Deleted data cannot be recovered. Uninstalling the game, or clearing its data in your device settings, removes the game data stored on your device.</p>
 
 <h2>9. Security</h2>
 <p>Data is sent over encrypted connections (HTTPS). Server rules allow each account to access only its own save. Access to the server is limited to the developer.</p>
@@ -177,12 +179,14 @@
 <table>
   <tr><th>정보</th><th>보유 기간</th></tr>
   <tr><td>게임 계정, 클라우드 세이브와 백업, 게임 우편</td><td>계정을 삭제할 때까지</td></tr>
-  <tr><td>구매 영수증 기록</td><td>계정 삭제 뒤에도 같은 영수증을 두 번 쓰지 못하게 계정 ID 없이 보관(부정 사용 방지)</td></tr>
+  <tr><td>장애 복구용 자동 백업</td><td>계정 삭제 뒤 7일 안에 저절로 만료</td></tr>
+  <tr><td>삭제 요청 기록(계정 ID와 요청 시각)</td><td>계정 삭제 뒤에도 보관(아직 로그인된 기기가 지운 데이터를 다시 쓰지 못하게)</td></tr>
+  <tr><td>구매 영수증 기록(상품, 주문 ID, 해시한 구매 토큰)</td><td>계정 삭제 뒤에도 같은 영수증을 두 번 쓰지 못하게 계정 ID 없이, 지운 시각과 함께 보관(부정 사용 방지)</td></tr>
   <tr><td>분석 데이터</td><td>14개월 뒤 자동 삭제</td></tr>
   <tr><td>오류 보고</td><td>90일(Firebase Crashlytics)</td></tr>
   <tr><td>문의 메일</td><td>요청 처리가 끝날 때까지</td></tr>
 </table>
-<p>계정과 서버 데이터를 지우려면 게임 설정에서 <em>클라우드 데이터 삭제</em>를 누르세요. 게임이 없다면 <a href="https://idle-dozer.web.app/delete.html">계정 삭제 페이지</a>의 안내를 따라 주세요. 계정을 삭제하면 서버의 계정, 클라우드 세이브, 백업, 게임 우편을 바로 지우고, 구매 영수증 기록에서 계정 ID를 지웁니다. 지운 전자 정보는 되살릴 수 없습니다. 앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 기기에 저장된 게임 정보가 지워집니다.</p>
+<p>계정과 서버 데이터를 지우려면 게임 설정에서 <em>클라우드 데이터 삭제</em>를 누르세요. 게임이 없다면 <a href="https://idle-dozer.web.app/delete.html">계정 삭제 페이지</a>의 안내를 따라 주세요. 계정을 삭제하면 서버의 계정, 클라우드 세이브, 백업, 게임 우편을 바로 지우고, 구매 영수증 기록에서 계정 ID를 지웁니다. 장애 복구용 자동 백업에 남은 사본은 7일 안에 저절로 만료되며, 지운 계정을 되살리는 데 쓰지 않습니다. 지운 전자 정보는 되살릴 수 없습니다. 앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 기기에 저장된 게임 정보가 지워집니다.</p>
 
 <h2>9. 안전성 확보 조치</h2>
 <p>데이터는 암호화된 연결(HTTPS)로 전송합니다. 서버 규칙으로 각 계정은 자기 세이브에만 접근할 수 있습니다. 서버 접근은 개발자로 한정합니다.</p>
