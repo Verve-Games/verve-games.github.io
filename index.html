@@ -8,57 +8,83 @@
 <meta property="og:title" content="VerveGames">
 <meta property="og:description" content="A mobile game studio.">
 <meta property="og:image" content="https://vervegames.io/og-image.png">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preload" href="figtree-black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="icon-v.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-  :root{--bg:#ffffff;--alt:#f5f5f5;--fg:#111111;--muted:#666666;--line:#e6e6e6}
+  @font-face{font-family:Figtree;src:url(figtree-black.woff2) format("woff2");font-weight:900;font-display:swap}
+  :root{--bg:#0a0a0a;--card:#141414;--fg:#ffffff;--muted:#9a9a9a;--line:rgba(255,255,255,.09);color-scheme:dark}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+  .wm,h1,h2,h3{font-family:Figtree,system-ui,sans-serif;font-weight:900}
+  .wm{letter-spacing:-.033em;line-height:1}
 
-  header{position:fixed;inset:0 0 auto 0;z-index:10;background:rgba(255,255,255,.9);backdrop-filter:blur(10px)}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo-s{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.4px}
-  .logo-s img{height:22px;display:block}
-  nav a{margin-left:28px;color:var(--muted);font-weight:600;font-size:15px}
+  header{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.74);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{font-size:28px}
+  nav a{margin-left:28px;color:var(--muted);font-weight:600;font-size:15px;transition:color .15s}
   nav a:hover{color:var(--fg)}
 
-  .hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}
-  .hero h1{font-size:clamp(56px,10vw,120px);font-weight:800;letter-spacing:-4px;line-height:1;margin:0}
-  .hero p{color:var(--muted);font-size:18px;margin:28px 0 0}
-  .down{position:absolute;bottom:40px;width:28px;height:28px;color:var(--fg)}
+  .eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 28px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .eyebrow::before{content:"";width:7px;height:7px;background:var(--fg)}
 
-  .game{background:var(--alt);padding:96px 0}
-  .game .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-  .game h2{font-size:clamp(34px,4.5vw,52px);font-weight:900;letter-spacing:-1.5px;line-height:1.1;margin:0 0 18px}
-  .game p{color:var(--muted);font-size:18px;margin:0 0 28px;max-width:440px}
-  .btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-  .btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 18px;border-radius:10px;background:#111;color:#fff;font-weight:700;font-size:15px;transition:opacity .15s}
-  .btn:hover{opacity:.8}
-  .btn svg{width:20px;height:20px}
-  .icon{width:48px;height:48px;border-radius:12px;border:1px solid var(--line)}
-  .phone-col{display:flex;justify-content:center}
-  .phone{width:250px;aspect-ratio:9/16;border-radius:36px;padding:9px;background:#111;box-shadow:0 30px 60px rgba(0,0,0,.18)}
-  .phone img{width:100%;height:100%;object-fit:cover;border-radius:28px;display:block}
+  .hero{padding:72px 0 96px;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;min-height:calc(100vh - 240px)}
+  .hero h1{font-size:clamp(96px,16vw,220px);margin:0 0 0 -.04em}
+  .hero p{color:var(--muted);font-size:20px;margin:20px 0 36px}
+  .art{position:relative;display:flex;justify-content:center;align-items:center;aspect-ratio:1}
+  .art::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.14),rgba(255,255,255,0))}
+  .art img{position:relative;width:52%;border-radius:22%;transform:rotate(-8deg);box-shadow:0 30px 80px rgba(0,0,0,.7),0 0 0 1px var(--line)}
 
-  .contact{padding:96px 0;text-align:center}
-  .contact h2{font-size:clamp(30px,4vw,44px);font-weight:900;letter-spacing:-1px;margin:0 0 28px}
-  .mails{display:flex;justify-content:center;gap:56px;flex-wrap:wrap}
-  .mails span{display:block;font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-  .mails a{font-size:20px;font-weight:700;border-bottom:2px solid var(--fg)}
+  .badges{display:flex;gap:12px;flex-wrap:wrap}
+  .badge{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 18px 0 14px;border:1px solid rgba(255,255,255,.35);border-radius:12px;background:#000;transition:border-color .15s}
+  .badge:hover{border-color:#fff}
+  .badge svg{width:24px;height:24px;flex:none}
+  .badge small{display:block;font-size:10px;line-height:1.1;letter-spacing:.02em;color:#ddd}
+  .badge b{display:block;font-size:19px;line-height:1.1;font-weight:600;letter-spacing:-.01em}
 
-  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
-  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  section.block{padding:96px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(40px,5vw,56px);letter-spacing:-.02em;line-height:1.05;margin:0 0 40px}
+
+  .game{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:stretch}
+  .game .card{display:flex;flex-direction:column;justify-content:center;padding:40px}
+  .card{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px}
+  .game .card::before{content:"";position:absolute;right:-20%;top:-30%;width:70%;aspect-ratio:1;background:var(--art) center/cover;filter:blur(70px);opacity:.28;pointer-events:none}
+  .game-head{position:relative;display:flex;align-items:center;gap:20px;margin-bottom:22px}
+  .game-head img{width:96px;height:96px;border-radius:22px;border:1px solid var(--line)}
+  .tag{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+  h3{font-size:30px;letter-spacing:-.015em;line-height:1.1;margin:0}
+  .game .card p.desc{position:relative;color:var(--muted);margin:0 0 28px;max-width:460px}
+  .shot{display:flex;justify-content:center;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+  .shot img{width:100%;max-width:240px;aspect-ratio:9/16;object-fit:cover;border-radius:22px;display:block;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+
+  .mails{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .mail{display:flex;align-items:center;gap:16px;padding:22px 0;border-top:1px solid var(--line)}
+  .mail:nth-child(odd){padding-right:24px}
+  .mail svg{width:22px;height:22px;flex:none}
+  .mail span{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .mail a{font-size:19px;font-weight:600}
+  .mail a:hover{text-decoration:underline;text-underline-offset:4px}
+
+  footer{border-top:1px solid var(--line);padding:40px 0 48px;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  footer .left{display:flex;align-items:center;gap:16px}
+  footer .wm{font-size:22px;color:var(--fg)}
   footer a:hover{color:var(--fg)}
 
-  @media (max-width:820px){
-    .game .wrap{grid-template-columns:1fr;gap:40px;text-align:center}
-    .game p{margin-left:auto;margin-right:auto}
-    .btns{justify-content:center}
-    .phone-col{order:-1}
-    .phone{width:220px}
-    .mails{gap:28px;flex-direction:column}
+  @media (max-width:860px){
+    .wrap{padding:0 22px}
+    .hero{padding:40px 0 72px}
+    .hero .wrap{grid-template-columns:1fr;min-height:0;gap:8px}
+    .art{max-width:340px;width:100%;margin:0 auto;order:-1}
+    .game{grid-template-columns:1fr}
+    .shot{order:-1}
+    .mails{grid-template-columns:1fr}
+    section.block{padding:72px 0}
   }
 </style>
 </head>
@@ -66,49 +92,74 @@
 
 <header>
   <div class="wrap">
-    <a class="logo-s" href="#">VerveGames</a>
+    <a class="logo wm" href="#" aria-label="VerveGames">verve</a>
     <nav><a href="#games">Games</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
-<div class="hero">
-  <h1>VerveGames</h1>
-  <p>A mobile game studio.</p>
-  <a class="down" href="#games" aria-label="Scroll to games">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-  </a>
-</div>
-
-<section id="games" class="game">
+<section class="hero">
   <div class="wrap">
-    <div class="phone-col"><div class="phone"><img src="drilltrain-mining-02.jpg" alt="Drill Train gameplay"></div></div>
     <div>
-      <h2>Drill Train:<br>Idle Mining</h2>
-      <p>Hop aboard the Drill Train and tunnel through entire planets, one mine at a time!</p>
-      <div class="btns">
-        <a class="btn" href="https://apps.apple.com/app/id6839793586" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.2-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-4.3zM13.9 4.9c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>App Store</a>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.vervegames.idledozer" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1zm11.3 8.7 2.6-2.6 3.3 1.9c.9.5.9 1.8 0 2.3l-3.3 1.9-2.6-2.6zM4.7 1.6l11.6 6.7-2.5 2.5zm9.1 11.6 2.5 2.5L4.7 22.4z"/></svg>Google Play</a>
-        <img class="icon" src="drilltrain-icon.png" alt="Drill Train icon">
+      <h1 class="wm" aria-label="VerveGames">verve</h1>
+      <p>A mobile game studio.</p>
+      <div class="badges">
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.vervegames.idledozer" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1zm11.3 8.7 2.6-2.6 3.3 1.9c.9.5.9 1.8 0 2.3l-3.3 1.9-2.6-2.6zM4.7 1.6l11.6 6.7-2.5 2.5zm9.1 11.6 2.5 2.5L4.7 22.4z"/></svg>
+          <span><small>GET IT ON</small><b>Google Play</b></span></a>
+        <a class="badge" href="https://apps.apple.com/app/id6839793586" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.2-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-4.3zM13.9 4.9c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span></a>
       </div>
+    </div>
+    <div class="art"><img src="drilltrain-icon.png" alt="Drill Train icon"></div>
+  </div>
+</section>
+
+<section id="games" class="block">
+  <div class="wrap">
+    <p class="eyebrow">Our games</p>
+    <div class="game">
+      <article class="card" style="--art:url(drilltrain-icon.png)">
+        <div class="game-head">
+          <img src="drilltrain-icon.png" alt="Drill Train icon">
+          <div><p class="tag">Idle</p><h3>Drill Train:<br>Idle Mining</h3></div>
+        </div>
+        <p class="desc">Hop aboard the Drill Train and tunnel through entire planets, one mine at a time!</p>
+        <div class="badges">
+          <a class="badge" href="https://play.google.com/store/apps/details?id=com.vervegames.idledozer" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1zm11.3 8.7 2.6-2.6 3.3 1.9c.9.5.9 1.8 0 2.3l-3.3 1.9-2.6-2.6zM4.7 1.6l11.6 6.7-2.5 2.5zm9.1 11.6 2.5 2.5L4.7 22.4z"/></svg>
+            <span><small>GET IT ON</small><b>Google Play</b></span></a>
+          <a class="badge" href="https://apps.apple.com/app/id6839793586" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.2-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-4.3zM13.9 4.9c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
+            <span><small>Download on the</small><b>App Store</b></span></a>
+        </div>
+      </article>
+      <div class="shot"><img src="drilltrain-mining-02.jpg" alt="Drill Train gameplay"></div>
     </div>
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="contact" class="block">
   <div class="wrap">
-    <h2>Contact</h2>
-    <div class="mails">
-      <div><span>Player support</span><a href="mailto:support@vervegames.io">support@vervegames.io</a></div>
-      <div><span>Business</span><a href="mailto:business@vervegames.io">business@vervegames.io</a></div>
+    <div class="card">
+      <p class="eyebrow">Contact</p>
+      <div class="mails">
+        <div class="mail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <div><span>Player support</span><a href="mailto:support@vervegames.io">support@vervegames.io</a></div>
+        </div>
+        <div class="mail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <div><span>Business</span><a href="mailto:business@vervegames.io">business@vervegames.io</a></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Verve Games</span>
+    <div class="left"><span class="wm">verve</span><span>© 2026 Verve Games</span></div>
     <a href="privacy-policy.html">Privacy Policy</a>
   </div>
 </footer>
