@@ -26,7 +26,7 @@
 <nav><a href="index.html">VerveGames</a><a href="#ko">한국어</a></nav>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: 2026-12-30</p>
+<p class="meta">Effective date: 2026-12-31</p>
 
 <p>This Privacy Policy explains how VerveGames ("we", "us") handles information when you play our mobile games published on Google Play and the Apple App Store under the developer name "VerveGames" (the "Games"). Section 1 applies to all Games. Section 2 describes the additional features of <strong>Drill Train: Idle Mining</strong>, and Section 2A those of <strong>Idle Restaurant</strong>. Games not described in Section 2 or 2A do not collect personal information other than through ads (Section 1), and keep game progress only on your device.</p>
 
@@ -68,7 +68,7 @@
 <p>Purchases are processed by Google Play or the Apple App Store. We do not receive your payment card details. To deliver your item and to stop the same receipt from being used twice, the game sends the purchase receipt to our server, which checks it with Google Play (on iPhone and iPad, by verifying Apple's digital signature on the receipt) and records the product, order or transaction ID, purchase type, time, and a hashed purchase token together with your game account. Once a day the server also reads the list of refunded orders from Google Play and records the order ID, the reason code, and the refund time. We do not take items back because of a refund.</p>
 
 <h3>2A.4 Analytics, crash reports, and server logs</h3>
-<p>We use Google Analytics for Firebase to understand how the game is played (for example sessions, progress, ads watched, and purchases), together with your app instance ID. We use Firebase Crashlytics to receive crash reports, which include stack traces, device information, and an installation ID. The game also downloads game settings from our server (Firebase Hosting) and uses Cloud Functions for server features. These services receive technical information such as your IP address, and our server logs may include your Player ID, product, and order ID.</p>
+<p>We use Google Analytics for Firebase to understand how the game is played (for example sessions, progress, ads watched, and purchases), together with your app instance ID. A daily copy of these analytics events is kept in Google BigQuery, in our own Google Cloud project, for analysis. We use Firebase Crashlytics to receive crash reports, which include stack traces, device information, and an installation ID. The game also downloads game settings from our server (Firebase Hosting) and uses Cloud Functions for server features. These services receive technical information such as your IP address, and our server logs may include your Player ID, product, and order ID.</p>
 
 <h3>2A.5 Notifications and support</h3>
 <p>Reminders are local notifications scheduled on your device, and only if you allow them. We do not send push messages from a server. If you contact us from the game, your email is filled in with your Player ID, app version, game data version, device model, operating system version, and language so we can help you. We use your email address only to reply to you.</p>
@@ -104,7 +104,7 @@
 </ul>
 
 <h2>4. Sharing and service providers</h2>
-<p>We do not sell your personal information. Google AdMob collects and uses data for advertising as described in Google's policies. Google LLC processes data on our behalf as our service provider for the following: user authentication, cloud save and server functions, analytics and its copy in Google BigQuery (the copy is for Drill Train only), crash reports, and remote settings (Firebase), account linking (Google Play Games, for Drill Train only), and purchases (Google Play Billing). For Drill Train only, Singular Labs, Inc. processes install attribution and ad measurement data for us, and Meta Platforms, Inc. and its affiliates receive app events through the Meta SDK to measure and optimize our ads on Facebook and Instagram, as described in Meta's policies. We share data only with the companies listed in this policy, and they protect it at a level equal to this policy.</p>
+<p>We do not sell your personal information. Google AdMob collects and uses data for advertising as described in Google's policies. Google LLC processes data on our behalf as our service provider for the following: user authentication, cloud save and server functions, analytics and its copy in Google BigQuery, crash reports, and remote settings (Firebase), account linking (Google Play Games, for Drill Train only), and purchases (Google Play Billing). For Drill Train only, Singular Labs, Inc. processes install attribution and ad measurement data for us, and Meta Platforms, Inc. and its affiliates receive app events through the Meta SDK to measure and optimize our ads on Facebook and Instagram, as described in Meta's policies. We share data only with the companies listed in this policy, and they protect it at a level equal to this policy.</p>
 <ul>
   <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
   <li><a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li>
@@ -168,7 +168,7 @@
 <hr>
 
 <h1 id="ko">개인정보처리방침</h1>
-<p class="meta">시행일: 2026-12-30</p>
+<p class="meta">시행일: 2026-12-31</p>
 
 <p>이 개인정보처리방침은 VerveGames(이하 "개발자")가 Google Play와 Apple App Store에 "VerveGames" 개발자 이름으로 게시한 모바일 게임(이하 "게임")을 이용할 때 정보가 어떻게 처리되는지 설명합니다. 1절은 모든 게임에 적용되고, 2절은 <strong>Drill Train: Idle Mining</strong>, 2A절은 <strong>Idle Restaurant</strong>에 있는 기능을 설명합니다. 2절과 2A절에 없는 게임은 광고(1절) 외에는 개인정보를 수집하지 않으며, 게임 진행은 기기에만 저장합니다.</p>
 
@@ -210,7 +210,7 @@
 <p>결제는 Google Play 또는 Apple App Store가 처리하며, 개발자는 카드 정보를 받지 않습니다. 상품을 지급하고 같은 영수증을 두 번 쓰지 못하게 하려고, 게임은 구매 영수증을 서버로 보냅니다. 서버는 Google Play에 확인한 뒤(iPhone과 iPad에서는 영수증에 있는 Apple의 전자 서명을 확인한 뒤) 상품, 주문 또는 거래 ID, 구매 유형, 시각, 해시한 구매 토큰을 게임 계정과 함께 기록합니다. 또 서버는 하루에 한 번 Google Play에서 환불된 주문 목록을 받아 주문 ID, 사유 코드, 환불 시각을 기록합니다. 환불을 이유로 지급한 상품을 회수하지는 않습니다.</p>
 
 <h3>2A.4 분석, 오류 보고, 서버 로그</h3>
-<p>게임이 어떻게 플레이되는지(예: 세션, 진행, 광고 시청, 구매) 알기 위해 Google Analytics for Firebase를 앱 인스턴스 ID와 함께 사용합니다. 오류 보고는 Firebase Crashlytics로 받으며, 여기에는 스택 트레이스와 기기 정보, 설치 ID가 들어갑니다. 게임은 서버(Firebase Hosting)에서 게임 설정을 내려받고, 서버 기능에 Cloud Functions를 씁니다. 이 서비스는 IP 주소 같은 기술 정보를 받으며, 서버 로그에는 사용자 번호, 상품, 주문 ID가 들어갈 수 있습니다.</p>
+<p>게임이 어떻게 플레이되는지(예: 세션, 진행, 광고 시청, 구매) 알기 위해 Google Analytics for Firebase를 앱 인스턴스 ID와 함께 사용합니다. 이 분석 이벤트의 사본은 분석을 위해 매일 개발자의 Google Cloud 프로젝트 안 Google BigQuery에 보관합니다. 오류 보고는 Firebase Crashlytics로 받으며, 여기에는 스택 트레이스와 기기 정보, 설치 ID가 들어갑니다. 게임은 서버(Firebase Hosting)에서 게임 설정을 내려받고, 서버 기능에 Cloud Functions를 씁니다. 이 서비스는 IP 주소 같은 기술 정보를 받으며, 서버 로그에는 사용자 번호, 상품, 주문 ID가 들어갈 수 있습니다.</p>
 
 <h3>2A.5 알림과 문의</h3>
 <p>알림은 이용자가 허용한 경우에만 기기 안에서 예약하는 로컬 알림이며, 서버에서 푸시를 보내지 않습니다. 게임 안에서 문의하면 도움을 드릴 수 있도록 메일에 사용자 번호, 앱 버전, 게임 데이터 버전, 기기 모델, 운영체제 버전, 언어가 들어갑니다. 이메일 주소는 답장에만 씁니다.</p>
@@ -249,7 +249,7 @@
 <p>개발자는 개인정보를 판매하지 않습니다. Google AdMob은 Google 정책에 따라 광고 목적으로 데이터를 수집하고 이용합니다. 개발자는 아래 업무를 위탁합니다. 또한 Drill Train에서만 Facebook과 Instagram 광고의 측정과 최적화를 위해 Meta SDK로 앱 이벤트를 Meta Platforms, Inc.와 그 계열사에 제공하며, Meta는 자사 정책에 따라 이를 처리합니다. 개발자는 이 방침에 적은 회사와만 데이터를 공유하며, 이 회사들은 이 방침과 같은 수준으로 데이터를 보호합니다.</p>
 <table>
   <tr><th>위탁받는 자</th><th>위탁 업무</th></tr>
-  <tr><td>Google LLC (Firebase)</td><td>이용자 인증, 클라우드 저장과 서버 기능, 이용 분석과 그 사본 보관(Google BigQuery, 사본은 Drill Train만), 오류 보고, 원격 설정</td></tr>
+  <tr><td>Google LLC (Firebase)</td><td>이용자 인증, 클라우드 저장과 서버 기능, 이용 분석과 그 사본 보관(Google BigQuery), 오류 보고, 원격 설정</td></tr>
   <tr><td>Google LLC (Google Play 게임즈)</td><td>게임 계정 연결(Drill Train만)</td></tr>
   <tr><td>Google LLC (Google Play 결제)</td><td>결제 처리와 영수증 확인</td></tr>
   <tr><td>Singular Labs, Inc.</td><td>설치 경로 확인과 광고 성과 측정(Drill Train만)</td></tr>
